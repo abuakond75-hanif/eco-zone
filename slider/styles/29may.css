@@ -1,0 +1,56 @@
+
+.worksans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400 ;
+  font-style: normal;
+}
+  /*dark 02 */
+
+.text-gray{
+     color: #424242;
+}
+/*dark 03 */
+     .text-light-gray{
+      color:#727272;
+     }
+     .bg-light{
+          background-color: rgb(167, 148, 124);
+
+     }
+
+/*shared styles */
+
+
+/*navbar related styles */
+
+
+
+.nav-item{
+    
+     list-style: none;
+     margin-right: 30px;
+     padding: 2px;
+}
+
+
+.nav-link{
+     margin-right: 30px;
+     text-decoration: none;
+     font-weight: 500;
+     
+
+}
+.navbar , banner{
+     max-width: 1440px;
+     margin:0%;
+}
+/*header styles */
+.ice-cream{
+   display:flex;
+   padding: left 20px;;
+}
+.hero{
+     background-color: rgb(225, 200, 169);
+     text-decoration: dotted;
+}
